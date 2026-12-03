@@ -4066,15 +4066,51 @@ figure.post-photo-figure figcaption,
 
 
 
-.article-body-content div > p:last-child,
+.article-body-content div:not(.post-img-wrap) > p:last-child:not([style*="color:#64748b"]):not([style*="color: #64748b"]),
 
 
 
-.article-body-content p:last-child {
+.article-body-content p:last-child:not([style*="color:#64748b"]):not([style*="color: #64748b"]) {
 
 
 
     margin-bottom: 0 !important;
+
+
+
+}
+
+
+
+/* 본문 화보 래퍼(.post-img-wrap) 하단 여백을 대표 썸네일(.article-featured-img-box, 28px)과 영구 통일 */
+
+
+
+.article-body-content .post-img-wrap {
+
+
+
+    width: 100% !important;
+
+
+
+    margin: 18px 0 28px 0 !important;
+
+
+
+    text-align: center !important;
+
+
+
+    display: block !important;
+
+
+
+    padding: 0 !important;
+
+
+
+    border: none !important;
 
 
 

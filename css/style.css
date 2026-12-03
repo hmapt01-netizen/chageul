@@ -4939,9 +4939,18 @@ span.badge-latest {
 .article-body-content div[style*="border-left"] p,
 .article-body-content blockquote p,
 .article-body-content div[style*="background"] > p:last-child,
-.article-body-content div > p:last-child,
-.article-body-content p:last-child {
+.article-body-content div:not(.post-img-wrap) > p:last-child:not([style*="color:#64748b"]):not([style*="color: #64748b"]),
+.article-body-content p:last-child:not([style*="color:#64748b"]):not([style*="color: #64748b"]) {
     margin-bottom: 0 !important;
+}
+
+.article-body-content .post-img-wrap {
+    width: 100% !important;
+    margin: 18px 0 28px 0 !important;
+    text-align: center !important;
+    display: block !important;
+    padding: 0 !important;
+    border: none !important;
 }
 
 
